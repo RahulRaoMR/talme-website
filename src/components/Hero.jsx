@@ -106,7 +106,14 @@ function Hero() {
             </article>
             <article className="hero-panel-card">
               <span className="hero-panel-metric">Global Reach</span>
-              <p>Cross-border support models for delivery continuity and scale.</p>
+              <p>
+                Cross-border support models for delivery continuity and scale.
+                We help organizations coordinate distributed teams across time
+                zones with flexible staffing, managed delivery support, and
+                clear communication. As priorities shift, engagement capacity
+                can adapt while teams stay aligned on milestones, quality, and
+                outcomes.
+              </p>
             </article>
           </div>
         </aside>
