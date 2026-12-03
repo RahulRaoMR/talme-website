@@ -104,15 +104,26 @@ function Hero() {
                 management.
               </p>
             </article>
-            <article className="hero-panel-card">
+            <article className="hero-panel-card hero-panel-card-global">
               <span className="hero-panel-metric">Global Reach</span>
               <p>
                 Cross-border support models for delivery continuity and scale.
-                We help organizations coordinate distributed teams across time
-                zones with flexible staffing, managed delivery support, and
-                clear communication. As priorities shift, engagement capacity
-                can adapt while teams stay aligned on milestones, quality, and
-                outcomes.
+                We help organizations coordinate distributed teams across
+                regions, align work across time zones, and add capacity as
+                priorities change.
+              </p>
+              <h3 className="hero-panel-global-title">
+                Coordinated delivery across regions
+              </h3>
+              <ul className="hero-panel-global-list">
+                <li>Flexible staffing and managed delivery support</li>
+                <li>Clear communication across teams and time zones</li>
+                <li>Shared milestones and consistent ways of working</li>
+                <li>Scalable capacity as project needs evolve</li>
+              </ul>
+              <p className="hero-panel-global-summary">
+                This helps teams keep projects moving while maintaining
+                continuity, quality, and focus on outcomes.
               </p>
             </article>
           </div>

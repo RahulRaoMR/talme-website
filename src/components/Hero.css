@@ -694,6 +694,10 @@
   border-top: 3px solid rgba(168, 121, 47, 0.55);
 }
 
+.hero-panel-card-global {
+  border-top: 3px solid rgba(7, 93, 215, 0.35);
+}
+
 .hero-panel-metric {
   color: var(--hero-gold);
 }
@@ -703,6 +707,47 @@
   color: var(--hero-ink);
   font-size: 1.2rem;
   line-height: 1.3;
+}
+
+.hero-panel-global-title {
+  margin: 18px 0 0;
+  color: var(--hero-ink);
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.hero-panel-global-list {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-panel-global-list li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--hero-ink-soft);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.hero-panel-global-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--hero-blue);
+}
+
+.hero-panel-grid .hero-panel-global-summary {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hero-line);
+  font-size: 0.92rem;
 }
 
 .hero-panel-grid p {
