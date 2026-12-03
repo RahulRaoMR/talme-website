@@ -96,12 +96,10 @@ function Hero() {
                 Committed to Responsible Business Practices
               </h3>
               <p>
-                At Talme Technologies, we are committed to responsible business
-                practices aligned with the Responsible Business Alliance (RBA)
-                Code of Conduct. We prioritise ethical recruitment, fair labour
-                practices, workplace safety, human rights, employee welfare, and
-                regulatory compliance across our operations and workforce
-                management.
+                Talme Technologies follows the Responsible Business Alliance
+                (RBA) Code of Conduct. We are committed to ethical recruitment,
+                fair labour, workplace safety, human rights, employee welfare,
+                and regulatory compliance across our operations and workforce.
               </p>
             </article>
             <article className="hero-panel-card">
