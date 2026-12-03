@@ -693,6 +693,13 @@
   color: var(--hero-gold);
 }
 
+.hero-panel-rba-title {
+  margin: 10px 0 0;
+  color: var(--hero-ink);
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
 .hero-panel-grid p {
   margin: 10px 0 0;
   color: var(--hero-ink-soft);

@@ -91,8 +91,18 @@ function Hero() {
 
           <div className="hero-panel-grid">
             <article className="hero-panel-card">
-              <span className="hero-panel-metric">Boardroom Ready</span>
-              <p>Operational visibility, decision support, and disciplined execution.</p>
+              <span className="hero-panel-metric">RBA Compliance</span>
+              <h3 className="hero-panel-rba-title">
+                Committed to Responsible Business Practices
+              </h3>
+              <p>
+                At Talme Technologies, we are committed to responsible business
+                practices aligned with the Responsible Business Alliance (RBA)
+                Code of Conduct. We prioritise ethical recruitment, fair labour
+                practices, workplace safety, human rights, employee welfare, and
+                regulatory compliance across our operations and workforce
+                management.
+              </p>
             </article>
             <article className="hero-panel-card">
               <span className="hero-panel-metric">Global Reach</span>
